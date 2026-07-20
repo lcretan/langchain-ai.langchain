@@ -91,7 +91,7 @@ simsimd = "^5.0.0"
 
 [tool.poetry.group.dev.dependencies]
 jupyter = "^1.0.0"
-setuptools = "^67.6.1"
+setuptools = ">=67.6.1,<79.0.0"
 grandalf = "^0.8"
 
 [tool.poetry.group.test.dependencies]
